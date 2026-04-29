@@ -28,10 +28,13 @@ Quando a luz está acesa **e** nenhum movimento é detectado por mais de N segun
 ## 🖥️ Demonstração
 
 ### Estado normal — luz acesa com movimento detectado
-![Estado normal](docs/estado_normal.png)
+![Estado normal](docs\estadonormal.png)
+
+### Apagado — luz apagada sem movimento detectado
+![apagado](docs\apagado.png)
 
 ### Alerta disparado — luz acesa sem ninguém
-![Alerta](docs/alerta.png)
+![Alerta](docs\alerta.png)
 
 ### Vídeo de funcionamento
 [▶ Assista ao vídeo de demonstração](docs/demo.mp4)
