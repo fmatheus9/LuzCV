@@ -1,6 +1,6 @@
 # 💡 LuzCV — Detector de Luz Acesa sem Ninguém
 
-> Aplicação de **Visão Computacional clássica** que monitora um ambiente via webcam e emite um alerta quando a luz está acesa mas não há ninguém no cômodo — ajudando a economizar energia elétrica.
+> Aplicação de **Visão Computacional** que monitora um ambiente via webcam e emite um alerta quando a luz está acesa mas não há ninguém no cômodo — ajudando a economizar energia elétrica.
 
 ---
 
